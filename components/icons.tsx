@@ -163,3 +163,39 @@ export function InstagramIcon({ className }: IconProps) {
     </svg>
   );
 }
+
+/** Box/scuderia: tetto a due falde con porta. */
+export function StableIcon({ className }: IconProps) {
+  return (
+    <svg {...strokeProps} className={className}>
+      <path d="M3 20V9.5L12 4l9 5.5V20" />
+      <path d="M9 20v-5h6v5" />
+      <path d="M3 20h18" />
+    </svg>
+  );
+}
+
+/** Paddock: recinto con pali e due traverse. */
+export function FenceIcon({ className }: IconProps) {
+  return (
+    <svg {...strokeProps} className={className}>
+      <path d="M5 5v15M12 5v15M19 5v15" />
+      <path d="M3 9h18M3 15h18" />
+    </svg>
+  );
+}
+
+/** Fieno e mangimi: spiga di grano. */
+export function WheatIcon({ className }: IconProps) {
+  return (
+    <svg {...strokeProps} className={className}>
+      <path d="M12 21V8" />
+      <path d="M12 8c-2-.2-3.5-1.7-3.5-3.5 2 .2 3.5 1.7 3.5 3.5z" />
+      <path d="M12 8c2-.2 3.5-1.7 3.5-3.5-2 .2-3.5 1.7-3.5 3.5z" />
+      <path d="M12 13c-2-.2-3.5-1.7-3.5-3.5 2 .2 3.5 1.7 3.5 3.5z" />
+      <path d="M12 13c2-.2 3.5-1.7 3.5-3.5-2 .2-3.5 1.7-3.5 3.5z" />
+      <path d="M12 18c-2-.2-3.5-1.7-3.5-3.5 2 .2 3.5 1.7 3.5 3.5z" />
+      <path d="M12 18c2-.2 3.5-1.7 3.5-3.5-2 .2-3.5 1.7-3.5 3.5z" />
+    </svg>
+  );
+}

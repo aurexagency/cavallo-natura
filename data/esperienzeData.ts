@@ -126,19 +126,19 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
   "in-pineta": {
     slug: "in-pineta",
     title: "Pineta",
-    subtitle: "Un’esperienza rilassante, adatta anche a principianti",
+    subtitle: "Un’ora a passo, adatta anche a principianti",
     headerBadges: [{ label: "Durata 1 Ora", tone: "wine" }],
     seo: {
-      title: "Pineta | Cavallo Natura Maremma",
+      title: "Pineta | Passeggiata a cavallo in Maremma",
       description:
-        "Vivi la magia di una passeggiata a passo di 1 ora nella Pineta del Tombolo a Marina di Grosseto. Accompagnati da un istruttore-guida, adatta anche a persone non esperte.",
+        "Passeggiata a passo di 1 ora nella Pineta del Tombolo a Marina di Grosseto, con istruttore-guida. Adatta anche a persone non esperte.",
       ogTitle: "Pineta | Cavallo Natura",
       ogDescription:
-        "Vivi la magia di una passeggiata a cavallo immersa nella natura, a passo nella Pineta del Tombolo. Un’esperienza rilassante adatta anche a persone non esperte.",
+        "Passeggiata a cavallo di 1 ora, a passo, nella Pineta del Tombolo. Adatta anche a persone non esperte.",
     },
     teaser: {
       title: "Pineta",
-      subtitle: "Un’esperienza rilassante nella Pineta del Tombolo",
+      subtitle: "Un’ora a passo nella Pineta del Tombolo",
       badge: "1 Ora",
     },
     heroImage: {
@@ -146,10 +146,10 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       alt: "Escursione guidata a cavallo nella pineta secolare di Marina di Grosseto",
     },
     overview: {
-      lead: "Vivi la magia di una passeggiata a cavallo immersa nella natura, nella Pineta del Tombolo. Accompagnato da un istruttore-guida, potrai goderti un’esperienza rigenerante in un’atmosfera tranquilla e autentica.",
+      lead: "Una passeggiata a cavallo di un’ora nella Pineta del Tombolo, con un istruttore-guida e un ritmo tranquillo.",
       paragraphs: [
-        "I sentieri ombreggiati dai pini marittimi secolari offrono un riparo naturale e una sensazione di pace immediata. Il ritmo disteso della passeggiata, rigorosamente a passo e cadenzato dal passo sicuro dei nostri cavalli, permette di assaporare ogni profumo della macchia mediterranea.",
-        "La presenza costante di una guida dedicata rende questa uscita perfetta sia per chi si avvicina all'equitazione per la prima volta, sia per chi desidera una parentesi di relax esclusivo in Maremma.",
+        "I sentieri sono ombreggiati da pini marittimi secolari. La passeggiata è tutta al passo e lascia il tempo di sentire i profumi della macchia mediterranea.",
+        "Una guida resta con voi per tutta l'uscita: va bene sia per chi sale a cavallo per la prima volta, sia per chi vuole un’ora di relax in Maremma.",
       ],
     },
     details: [
@@ -180,7 +180,7 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       src: "/videos/esperienze/in-pineta.mp4",
       poster: "/pagine-servizi/foto-in-pineta.webp",
       caption:
-        "Un assaggio della quiete che si respira cavalcando tra i sentieri della Pineta del Tombolo.",
+        "Il percorso nella Pineta del Tombolo.",
       ariaLabel: "Video della passeggiata a passo di 1 ora nella Pineta del Tombolo",
     },
     gallery: [
@@ -190,9 +190,9 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       { src: "/gallery/in-pineta/dsc03946.jpg", alt: "Passeggiata a cavallo in totale tranquillità nel bosco maremmano" },
     ],
     cta: {
-      eyebrow: "Prenotazione Rapida",
-      title: "Pronto a Vivere la Maremma a Cavallo?",
-      text: "Verifica subito la disponibilità dell'esperienza Pineta (1 ora): scrivici su WhatsApp per fissare il giorno e l'orario migliore per te.",
+      eyebrow: "Prenotazione",
+      title: "Prenota la passeggiata in pineta",
+      text: "Scrivici su WhatsApp per verificare la disponibilità della passeggiata di 1 ora e fissare giorno e orario.",
     },
     whatsappMessage:
       "Ciao Cavallo Natura! Vorrei prenotare l'esperienza Pineta. Potete indicarmi le disponibilità?",
@@ -201,13 +201,13 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
   "in-pineta-e-spiaggia": {
     slug: "in-pineta-e-spiaggia",
     title: "Pineta e Spiaggia",
-    subtitle: "Due passeggiate private, un’unica emozione",
+    subtitle: "Due passeggiate private tra pineta e mare",
     headerBadges: [
       { label: "2 Proposte", tone: "wine" },
       { label: "Adatte anche a principianti", tone: "pine" },
     ],
     seo: {
-      title: "Pineta e Spiaggia | Cavallo Natura Maremma",
+      title: "Pineta e Spiaggia | Passeggiata a cavallo in Maremma",
       description:
         "Due passeggiate private a cavallo a Marina di Grosseto: 2 ore tra la Pineta del Tombolo e un tratto di spiaggia, oppure 2 ore e 45 minuti con 2,5 km di spiaggia libera sulla battigia. Istruttore dedicato, adatte anche a principianti.",
       ogTitle: "Pineta e Spiaggia | Cavallo Natura",
@@ -217,7 +217,7 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
     },
     teaser: {
       title: "In Pineta e Spiaggia",
-      subtitle: "L'incontro magico tra il bosco e il mare",
+      subtitle: "Due passeggiate private tra pineta e mare",
       badge: "2 Proposte",
     },
     heroImage: {
@@ -225,15 +225,15 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       alt: "Passeggiata privata a cavallo tra la Pineta del Tombolo e la battigia in riva al mare",
     },
     overview: {
-      lead: "Vivi la magia di una rilassante passeggiata a cavallo tra la Pineta del Tombolo e la spiaggia. Accompagnato da una guida esperta, potrai goderti un percorso immerso nella natura, in un’atmosfera tranquilla e rigenerante.",
+      lead: "Una passeggiata a cavallo tra la Pineta del Tombolo e la spiaggia, con un istruttore dedicato e un ritmo tranquillo.",
       paragraphs: [
-        "L'itinerario si sviluppa lungo i sentieri protetti e ombreggiati della secolare Pineta del Tombolo, dove il profumo inconfondibile di pini marittimi e macchia mediterranea scandisce i primi passi in sella, fino a schiudersi davanti allo spettacolo aperto del Mar Tirreno.",
-        "Scegli la formula che preferisci: due ore con un tratto di spiaggia libera, oppure due ore e quarantacinque minuti con ben 2,5 km direttamente sulla battigia. In entrambi i casi un istruttore dedicato assicura serenità, supporto e cura a ciascun cavaliere.",
+        "Si parte dai sentieri ombreggiati della Pineta del Tombolo, tra pini marittimi e macchia mediterranea, e si arriva al Mar Tirreno.",
+        "Puoi scegliere tra due ore con un tratto di spiaggia libera, oppure due ore e quarantacinque minuti con 2,5 km sulla battigia. In entrambi i casi un istruttore dedicato segue ogni cavaliere.",
       ],
     },
     proposals: {
       eyebrow: "Scegli la tua passeggiata",
-      title: "Due Modi di Vivere il Mare",
+      title: "Due passeggiate tra pineta e mare",
       sharedEyebrow: "Valido per entrambe le passeggiate",
       sharedTitle: "Prima di Partire",
       items: [
@@ -241,7 +241,7 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
           id: "passeggiata-2-ore",
           number: "Proposta 01",
           title: "Passeggiata privata a cavallo – 2 ore",
-          tagline: "Un’esperienza rilassante, adatta anche a principianti",
+          tagline: "Pineta e breve tratto di spiaggia, adatta anche a principianti",
           badge: "Pineta e spiaggia",
           image: {
             src: "/gallery/in-pineta/dsc03362.jpg",
@@ -266,7 +266,7 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
           id: "passeggiata-2-ore-45-minuti",
           number: "Proposta 02",
           title: "Passeggiata privata a cavallo – 2 ore e 45 minuti, in riva al mare",
-          tagline: "Un’esperienza unica, adatta anche a principianti",
+          tagline: "Più tempo in riva al mare, adatta anche a principianti",
           badge: "Più mare",
           image: {
             src: "/gallery/in-riva-al-mare/dsc04964.jpg",
@@ -295,19 +295,19 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       src: "/videos/esperienze/in-pineta-e-spiaggia.mp4",
       poster: "/pagine-servizi/foto-in-pineta-e-spiaggia.webp",
       caption:
-        "L'emozione autentica di cavalcare lungo la battigia, accompagnati dal respiro del mare e dalla brezza marina.",
+        "Il percorso lungo la battigia.",
       ariaLabel: "Video delle passeggiate a cavallo tra la pineta e il mare",
     },
     gallery: [
-      { src: "/gallery/in-riva-al-mare/dsc04792.jpg", alt: "Passeggiata a cavallo in riva al mare con la brezza marina" },
-      { src: "/gallery/in-riva-al-mare/dsc05294.jpg", alt: "Emozione unica di cavalcare a pochi passi dalle onde" },
-      { src: "/gallery/in-riva-al-mare/dsc05390.jpg", alt: "Momento di totale libertà a cavallo sulla spiaggia" },
+      { src: "/gallery/in-riva-al-mare/dsc04792.jpg", alt: "Passeggiata a cavallo in riva al mare" },
+      { src: "/gallery/in-riva-al-mare/dsc05294.jpg", alt: "Cavallo e cavaliere a pochi passi dalle onde" },
+      { src: "/gallery/in-riva-al-mare/dsc05390.jpg", alt: "Cavaliere a cavallo sulla spiaggia" },
       { src: "/gallery/in-riva-al-mare/dsc06470.jpg", alt: "Colori caldi del tramonto sulla spiaggia di Marina di Grosseto" },
     ],
     cta: {
-      eyebrow: "Prenotazione Rapida",
-      title: "Pronto a Vivere la Magia in Riva al Mare?",
-      text: "Verifica subito la disponibilità: scrivici su WhatsApp e scegli tra la passeggiata di 2 ore e quella di 2 ore e 45 minuti. Fisseremo insieme la data e l'orario ideali per te e i tuoi compagni di avventura.",
+      eyebrow: "Prenotazione",
+      title: "Prenota la passeggiata tra pineta e mare",
+      text: "Scrivici su WhatsApp e scegli tra la passeggiata di 2 ore e quella di 2 ore e 45 minuti. Fissiamo insieme data e orario.",
     },
     whatsappMessage:
       "Ciao Cavallo Natura! Vorrei prenotare una passeggiata Pineta e Spiaggia. Potete indicarmi le disponibilità e le differenze tra le due proposte?",
@@ -316,13 +316,13 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
   "per-esperti": {
     slug: "per-esperti",
     title: "Escursione per Esperti",
-    subtitle: "Energia, tecnica e libertà in piena sintonia col cavallo",
+    subtitle: "Passo, trotto e galoppo, per chi ha già esperienza",
     headerBadges: [
       { label: "Cavalieri Esperti", tone: "wine" },
       { label: "2 Proposte", tone: "pine" },
     ],
     seo: {
-      title: "Escursioni a Cavallo per Esperti e Galoppo in Spiaggia | Cavallo Natura",
+      title: "Escursioni a Cavallo per Esperti e Galoppo in Spiaggia",
       description:
         "Sei un cavaliere esperto? Scegli tra un'escursione di un'intera giornata a Diaccia Botrona e una passeggiata privata di 2 ore tra la pineta e la spiaggia, in Maremma.",
       ogTitle: "Escursioni a Cavallo per Esperti e Galoppo in Spiaggia | Cavallo Natura",
@@ -331,7 +331,7 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
     },
     teaser: {
       title: "Escursione per Esperti",
-      subtitle: "Energia, tecnica e libertà in piena sintonia col cavallo",
+      subtitle: "Passo, trotto e galoppo, per chi ha già esperienza",
       badge: "Avanzato",
     },
     heroImage: {
@@ -339,15 +339,15 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       alt: "Cavaliere esperto al galoppo sulla battigia al tramonto, con il mare e l'orizzonte sullo sfondo",
     },
     overview: {
-      lead: "Un'avventura dinamica ed emozionante, progettata per chi ha già esperienza in sella: scegli tra la giornata intera a Diaccia Botrona e la passeggiata di 2 ore tra pineta e spiaggia.",
+      lead: "Per chi ha già esperienza in sella: una giornata intera a Diaccia Botrona oppure una passeggiata di 2 ore tra pineta e spiaggia.",
       paragraphs: [
-        "Per i cavalieri esperti, la Maremma offre un terreno di equitazione di rara bellezza. Questo percorso valorizza la complicità e l'ascolto reciproco tra cavaliere e cavallo, alternando tratti di passo disteso a momenti più dinamici di trotto e galoppo.",
-        "Attraverseremo i sentieri più suggestivi della pineta fino a raggiungere i tratti di litorale dove, in totale sicurezza e nel pieno rispetto del benessere dell'animale, potrai provare la sensazione unica di galoppare in riva al mare.",
+        "Il percorso alterna tratti al passo a momenti di trotto e galoppo e chiede intesa e ascolto tra cavaliere e cavallo.",
+        "Si attraversa la pineta fino al litorale, dove si può galoppare in riva al mare in sicurezza e nel rispetto del benessere dell'animale.",
       ],
     },
     proposals: {
       eyebrow: "Scegli la tua escursione",
-      title: "Due Avventure in Sella",
+      title: "Due escursioni per esperti",
       sharedEyebrow: "Valido per entrambe le proposte",
       sharedTitle: "Prima di Partire",
       items: [
@@ -385,7 +385,7 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
           title: "Passeggiata privata a cavallo – 2 ore (per esperti)",
           tagline: "Pineta del Tombolo e un suggestivo tratto di spiaggia",
           description:
-            "Vivi la magia di una cavalcata immersa nella natura, tra la Pineta del Tombolo e un suggestivo tratto di spiaggia. Accompagnato da una guida esperta, potrai goderti un'esperienza rigenerante in un'atmosfera autentica e rilassante.",
+            "Una cavalcata tra la Pineta del Tombolo e un tratto di spiaggia, con una guida esperta.",
           badge: "2 ore",
           image: {
             src: "/gallery/in-riva-al-mare/dsc05382.jpg",
@@ -418,7 +418,7 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       src: "/videos/esperienze/per-esperti.mp4",
       poster: "/esperienze-a-cavallo/per-esperti.jpeg",
       caption:
-        "Pura adrenalina ed eleganza: l'armonia del galoppo lungo il litorale della Maremma Toscana.",
+        "Il galoppo lungo il litorale della Maremma Toscana.",
       ariaLabel: "Video delle escursioni a cavallo per esperti",
     },
     gallery: [
@@ -428,9 +428,9 @@ export const EXPERIENCES_DETAILS: Record<ExperienceSlug, ExperienceDetail> = {
       { src: "/gallery/in-pineta/3.jpg", alt: "Sentiero tecnico nella Pineta del Tombolo percorso a cavallo" },
     ],
     cta: {
-      eyebrow: "Escursione per Esperti",
-      title: "Pronto a Salire in Sella?",
-      text: "Prenota la tua esperienza in pochi istanti: scrivici su WhatsApp per verificare le disponibilità oppure richiedi informazioni. Ti aiuteremo a scegliere il cavallo e l'orario più adatti a te.",
+      eyebrow: "Escursione per esperti",
+      title: "Prenota l'escursione per esperti",
+      text: "Scrivici su WhatsApp per verificare le disponibilità o chiedere informazioni. Ti aiutiamo a scegliere il cavallo e l'orario più adatti a te.",
     },
     whatsappMessage:
       "Ciao Cavallo Natura! Sono un cavaliere esperto e vorrei prenotare l'Escursione per Esperti. Potete indicarmi le disponibilità?",

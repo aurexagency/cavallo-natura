@@ -142,7 +142,7 @@ export default function ExperienceProposal({ proposal, index, bgClass, lead }: E
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Verifica la disponibilità su WhatsApp: ${proposal.title}`}
-              className="inline-flex items-center justify-center gap-3 self-stretch sm:self-start px-8 py-3.5 rounded-[var(--radius-btn)] bg-[var(--color-pine)] text-white font-semibold tracking-wide uppercase text-sm shadow-md transition-[transform,box-shadow,background-color] duration-300 hover:bg-[var(--color-wine)] hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-pine)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+              className="inline-flex items-center justify-center gap-3 self-stretch sm:self-start px-8 py-3.5 rounded-[var(--radius-btn)] bg-[var(--color-pine)] text-white font-semibold tracking-wide text-sm shadow-md transition-[transform,box-shadow,background-color] duration-300 hover:bg-[var(--color-wine)] hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-pine)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
             >
               <WhatsAppIcon className="w-5 h-5" />
               Verifica la disponibilità

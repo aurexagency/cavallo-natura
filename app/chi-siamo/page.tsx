@@ -1,132 +1,136 @@
 import { Metadata } from 'next';
+import Image from 'next/image';
 import Button from '@/components/ui/Button';
 
 // 1. Architettura Semantica e SEO: Esportazione Metadata nativo
 export const metadata: Metadata = {
-  title: 'Chi Siamo | Centro Equestre Grosseto | Cavallo Natura',
-  description: 'Cavallo Natura è un centro equestre immerso nella Maremma toscana vicino Grosseto. Una famiglia, una passione per i cavalli e per la natura incontaminata.',
+  title: 'Chi Siamo | Centro Equestre Grosseto',
+  description: 'Cavallo Natura è un centro equestre di famiglia a Marina di Grosseto, vicino alla pineta del Tombolo. Passeggiate a cavallo, pensione e servizi per ogni livello.',
 };
+
+const bodyText = "text-[var(--color-saddle)] text-lg md:text-xl leading-relaxed flex flex-col gap-6";
+const heading = "font-[family-name:var(--font-display)] text-4xl md:text-6xl text-[var(--color-wine)] leading-tight";
+const eyebrow = "block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-3 font-medium tracking-wide";
+const photoFrame = "relative w-full overflow-hidden rounded-[var(--radius-card)] shadow-2xl";
 
 export default function ChiSiamoPage() {
   return (
-    // 2. Token Colore e Spaziatura: Sfondo var(--color-sand), ampio respiro
     <div className="min-h-screen bg-[var(--color-sand)] pt-32 pb-32 overflow-x-hidden flex flex-col gap-24 md:gap-40">
-      
-      {/* SEZIONE 1: Una famiglia, una passione */}
-      <section className="container mx-auto px-4 md:px-8">
-        <article data-reveal className="max-w-4xl mx-auto flex flex-col gap-8 md:gap-10">
-          <header data-reveal>
-            <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-3 font-medium tracking-wide">
-              Una famiglia, una passione:
-            </span>
-            <h1 className="font-[family-name:var(--font-display)] text-5xl md:text-7xl lg:text-8xl text-[var(--color-wine)] leading-tight">
-              Quella per i cavalli e per la Maremma.
-            </h1>
-          </header>
-          
-          <div className="text-[var(--color-saddle)] text-lg md:text-xl leading-relaxed flex flex-col gap-6">
-            <p>
-              <strong>Cavallo Natura</strong> è gestito da una famiglia che ha fatto dell'amore per i cavalli e per la Maremma uno stile di vita. Ogni membro porta il proprio contributo: dalla cura degli animali alla conduzione delle passeggiate, dall'ospitalità al rispetto per l'ambiente.
-            </p>
-            <p>
-              <strong>L'atmosfera familiare si riflette in ogni dettaglio:</strong> accoglienza semplice, attenzione personalizzata, relazioni autentiche.
-            </p>
-          </div>
-          
-          {/* Integrazione Componente Globale Button */}
-          <div className="mt-4">
-            <Button as="link" href="/contatti" variant="outline">
-              RICHIEDI INFORMAZIONI &rarr;
-            </Button>
-          </div>
-        </article>
-      </section>
 
-      {/* SEZIONE 2: Centro Equestre Grosseto (Sfondo a contrasto crema) */}
-      <section className="bg-[var(--color-cn-cream)] py-24 md:py-32 lg:py-40 relative">
-        <div className="container mx-auto px-4 md:px-8 text-center">
-          <article data-reveal className="max-w-5xl mx-auto flex flex-col items-center gap-8 md:gap-12">
-            
-            {/* Divisore decorativo (l'icona andrà reinserita quando sarà disponibile il file) */}
-            <div className="w-16 h-px bg-[var(--color-wine)] opacity-50 mb-2" aria-hidden="true" />
-            
-            <header data-reveal className="flex flex-col items-center gap-3 w-full">
-              <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] font-medium tracking-wide">
-                Immersi nella natura, guidati dalla passione
-              </span>
-              <h2 className="font-[family-name:var(--font-display)] text-5xl md:text-7xl lg:text-8xl text-[var(--color-wine)] leading-tight">
-                Centro Equestre Grosseto
-              </h2>
+      {/* SEZIONE 1: chi siamo, testo a sinistra e foto a destra */}
+      <section className="container mx-auto px-4 md:px-8">
+        <div className="grid lg:grid-cols-[1.15fr_0.85fr] gap-12 lg:gap-20 items-center">
+          <div data-reveal className="flex flex-col gap-8 md:gap-10">
+            <header>
+              <span className={eyebrow}>Chi siamo</span>
+              <h1 className="font-[family-name:var(--font-display)] text-5xl md:text-7xl text-[var(--color-wine)] leading-tight">
+                Un centro equestre di famiglia a Marina di Grosseto
+              </h1>
             </header>
 
-            <div className="text-[var(--color-saddle)] text-lg md:text-xl leading-relaxed md:text-center text-justify mt-2 max-w-4xl">
+            <div className={bodyText}>
               <p>
-                <strong>Cavallo Natura</strong> è un centro equestre immerso nel cuore della Maremma toscana vicino Grosseto, nato dalla passione di una famiglia per il mondo equestre e per la natura incontaminata. A pochi passi dalla splendida <strong className="text-[var(--color-pine)]">Pineta del Tombolo</strong> e dalle ampie spiagge della costa tirrenica, il nostro maneggio offre un'esperienza unica di contatto autentico con la natura e con i cavalli.
+                <strong>Cavallo Natura</strong> è gestito da una famiglia. Ognuno si occupa di una parte: la cura dei cavalli, le passeggiate, l&apos;accoglienza, il rispetto dell&apos;ambiente.
+              </p>
+              <p>
+                Accoglienza semplice e attenzione per ogni ospite: è così che lavoriamo ogni giorno.
               </p>
             </div>
 
-            <div className="mt-4">
+            <div className="mt-2">
               <Button as="link" href="/contatti" variant="outline">
-                RICHIEDI INFORMAZIONI &rarr;
+                Scrivici per informazioni &rarr;
               </Button>
             </div>
-          </article>
+          </div>
+
+          <div data-reveal className={`${photoFrame} aspect-[4/5] max-w-md lg:max-w-none mx-auto w-full`}>
+            <Image
+              src="/gallery/in-pineta/dsc04167.jpg"
+              alt="Amazzone su un cavallo bianco nella pineta del Tombolo"
+              fill
+              sizes="(max-width: 1024px) 90vw, 40vw"
+              className="object-cover"
+              priority
+            />
+          </div>
         </div>
       </section>
 
-      {/* SEZIONE 3: Filosofia e approccio */}
-      <section className="container mx-auto px-4 md:px-8">
-        <article data-reveal className="max-w-4xl mx-auto flex flex-col gap-8 md:gap-10">
-          <header data-reveal>
-            <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-3 font-medium tracking-wide">
-              Un'esperienza lenta, autentica
-            </span>
-            <h2 className="font-[family-name:var(--font-display)] text-5xl md:text-7xl lg:text-8xl text-[var(--color-wine)] leading-tight">
-              Filosofia e approccio:
-            </h2>
-          </header>
-          
-          <div className="text-[var(--color-saddle)] text-lg md:text-xl leading-relaxed flex flex-col gap-6">
-            <p>
-              Il centro promuove <strong className="text-[var(--color-pine)]">una filosofia lenta e naturale</strong>: ogni attività viene svolta nel pieno rispetto dei ritmi dell'animale e della persona. I cavalli vivono liberi nei paddock, socializzano in branco e si relazionano con l'essere umano in maniera equilibrata e senza costrizioni.
-            </p>
-            <p>
-              Anche le escursioni sono pensate per offrire esperienze rilassanti, a passo tranquillo, adatte anche a chi è alla prima esperienza. <strong>Le guide</strong> accompagnano con attenzione, trasmettendo rispetto, fiducia e conoscenza del territorio.
-            </p>
-          </div>
-          
-          <div className="mt-4">
-            <Button as="link" href="/prenotazioni" variant="outline">
-              PRENOTA LA TUA PASSEGGIATA
-            </Button>
-          </div>
-        </article>
-      </section>
-
-      {/* SEZIONE 4: Un rifugio di bellezza autentica */}
+      {/* SEZIONE 2: il luogo, foto a sinistra e testo a destra (sfondo crema) */}
       <section className="bg-[var(--color-cn-cream)] py-24 md:py-32 lg:py-40">
         <div className="container mx-auto px-4 md:px-8">
-          <article data-reveal className="max-w-5xl mx-auto flex flex-col gap-16 md:gap-24">
-            <div className="max-w-4xl flex flex-col gap-8 md:gap-10">
-              <header data-reveal>
-                <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-3 font-medium tracking-wide">
-                  Qui dove natura, persone e animali si incontrano
-                </span>
-                <h2 className="font-[family-name:var(--font-display)] text-5xl md:text-7xl lg:text-8xl text-[var(--color-wine)] leading-tight">
-                  Un rifugio di bellezza autentica
-                </h2>
-              </header>
-              
-              <div className="text-[var(--color-saddle)] text-lg md:text-xl leading-relaxed flex flex-col gap-6">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div data-reveal className={`${photoFrame} aspect-[4/3] order-last lg:order-first`}>
+              <Image
+                src="/gallery/in-pineta/1.jpg"
+                alt="Cavaliere su un sentiero tra la macchia mediterranea"
+                fill
+                sizes="(max-width: 1024px) 90vw, 45vw"
+                className="object-cover"
+              />
+            </div>
+
+            <div data-reveal className="flex flex-col gap-8">
+              <h2 className={heading}>Tra la pineta del Tombolo e il mare</h2>
+              <div className={bodyText}>
                 <p>
-                  <strong className="text-[var(--color-pine)]">Nel cuore della Maremma, tra boschi, colline e scorci di mare</strong>, Cavallo Natura è più di un centro equestre: è un luogo dove le persone possono riscoprire il contatto con la natura, ascoltare il silenzio, camminare a fianco dei cavalli e ritrovare un ritmo più umano.
-                </p>
-                <p>
-                  <strong>È un invito a rallentare, ad osservare, a rispettare.</strong> A lasciarsi guidare non solo dal cavallo, ma anche dalla bellezza semplice e potente di un territorio che ha ancora molto da raccontare.
+                  Il maneggio è vicino a Grosseto, a pochi passi dalla <strong className="text-[var(--color-pine)]">Pineta del Tombolo</strong> e dalle spiagge della costa tirrenica. Da qui partono tutte le nostre passeggiate a cavallo.
                 </p>
               </div>
             </div>
-          </article>
+          </div>
+        </div>
+      </section>
+
+      {/* SEZIONE 3: come lavoriamo, solo testo su due colonne */}
+      <section className="container mx-auto px-4 md:px-8">
+        <div data-reveal className="max-w-6xl mx-auto flex flex-col gap-10 md:gap-14">
+          <header className="max-w-3xl">
+            <span className={eyebrow}>Come lavoriamo</span>
+            <h2 className={heading}>Ogni attività segue i ritmi del cavallo e della persona</h2>
+          </header>
+
+          <div className={`${bodyText} md:grid md:grid-cols-2 md:gap-14`}>
+            <p>
+              I cavalli vivono liberi nei paddock, in branco, e hanno con le persone un rapporto equilibrato e senza costrizioni.
+            </p>
+            <p>
+              Le escursioni sono a passo tranquillo e adatte anche a chi è alla prima esperienza. <strong>Le guide</strong> accompagnano ogni uscita e conoscono bene il territorio.
+            </p>
+          </div>
+
+          <div>
+            <Button as="link" href="/prenotazioni" variant="outline">
+              Prenota una passeggiata
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* SEZIONE 4: il territorio, testo a sinistra e foto a destra (sfondo crema) */}
+      <section className="bg-[var(--color-cn-cream)] py-24 md:py-32 lg:py-40">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-20 items-center">
+            <div data-reveal className="flex flex-col gap-8">
+              <h2 className={heading}>Boschi, colline e mare</h2>
+              <div className={bodyText}>
+                <p>
+                  Siamo nel cuore della Maremma. Qui si cammina a fianco dei cavalli, tra boschi, colline e tratti di costa, e si ascolta il silenzio.
+                </p>
+              </div>
+            </div>
+
+            <div data-reveal className={`${photoFrame} aspect-[4/3]`}>
+              <Image
+                src="/gallery/in-riva-al-mare/in-riva-al-mare-4.jpg"
+                alt="Amazzone su un cavallo bianco in riva al mare"
+                fill
+                sizes="(max-width: 1024px) 90vw, 55vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
         </div>
       </section>
 

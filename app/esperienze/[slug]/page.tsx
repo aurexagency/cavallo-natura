@@ -299,7 +299,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
 
       {/* ── Sezione 5: Video ── */}
       <section aria-labelledby="video-title" className={`${altBg(++section)} py-16 md:py-24 px-4 md:px-8`}>
-        <SectionHeader id="video-title" eyebrow="Vivi l'Atmosfera" title="Il Percorso in Video" />
+        <SectionHeader id="video-title" eyebrow="Video" title="Guarda il percorso" />
 
         <figure className="max-w-5xl mx-auto">
           <div className="relative w-full aspect-video rounded-[var(--radius-card)] overflow-hidden shadow-2xl bg-[var(--color-cn-charcoal)] border border-[var(--color-saddle)]/15">
@@ -323,7 +323,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
 
       {/* ── Sezione 6: Galleria ── */}
       <section aria-labelledby="gallery-title" className={`${altBg(++section)} py-16 md:py-24 px-4 md:px-8`}>
-        <SectionHeader id="gallery-title" eyebrow="Scatti dal Percorso" title="Frammenti d'Emozione" />
+        <SectionHeader id="gallery-title" eyebrow="Gallery" title="Le foto della passeggiata" />
 
         <ul className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto" role="list">
           {experience.gallery.map((image) => (
@@ -345,7 +345,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
 
       {/* ── Sezione 7: Altre esperienze ── */}
       <aside aria-labelledby="other-title" className={`${altBg(++section)} py-16 md:py-24 px-4 md:px-8`}>
-        <SectionHeader id="other-title" eyebrow="Continua a Esplorare" title="Altri Percorsi in Sella" />
+        <SectionHeader id="other-title" eyebrow="Altre passeggiate" title="Le altre esperienze" />
 
         <ul className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 max-w-6xl mx-auto" role="list">
           {otherExperiences.map((other) => (
@@ -372,7 +372,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
                   <h3 className="font-display text-2xl md:text-4xl text-[var(--color-cn-cream)]">{other.teaser.title}</h3>
                   <p className="font-sans text-sm md:text-base text-[var(--color-cn-sand-lt)]">{other.teaser.subtitle}</p>
                   <span className="mt-2 inline-flex items-center gap-2 font-sans text-sm uppercase tracking-[0.15em] font-semibold text-[var(--color-cn-gold)]">
-                    Scopri il percorso
+                    Vedi il percorso
                     <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1">
                       →
                     </span>
@@ -387,7 +387,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
       {/* ── Sezione 8: CTA & Contatto ── */}
       <section aria-labelledby="cta-title" className="bg-[var(--color-pine)] py-20 md:py-28 px-4 md:px-8 text-center text-[var(--color-cn-cream)]">
         <div className="max-w-3xl mx-auto flex flex-col items-center gap-6">
-          <span className="font-sans text-xs md:text-sm uppercase tracking-[0.2em] font-medium text-[var(--color-cn-gold)]">
+          <span className="font-sans text-sm md:text-base tracking-wide font-medium text-[var(--color-cn-gold)]">
             {experience.cta.eyebrow}
           </span>
           <h2 id="cta-title" className="font-display text-4xl sm:text-5xl md:text-6xl text-white leading-tight">
@@ -402,7 +402,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Prenota l'esperienza ${experience.title} su WhatsApp`}
-              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-4 rounded-[var(--radius-btn)] bg-[var(--color-cn-gold)] text-[var(--color-cn-charcoal)] font-semibold tracking-wide uppercase text-base shadow-lg transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-4 rounded-[var(--radius-btn)] bg-[var(--color-cn-gold)] text-[var(--color-cn-charcoal)] font-semibold tracking-wide text-base shadow-lg transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none motion-reduce:hover:translate-y-0"
             >
               <WhatsAppIcon className="w-5 h-5" />
               Prenota su WhatsApp
@@ -414,7 +414,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
               size="lg"
               className="w-full sm:w-auto !border-white !text-white hover:!bg-white hover:!text-[var(--color-pine)] before:!bg-white"
             >
-              RICHIEDI INFORMAZIONI
+              Chiedi informazioni
             </Button>
           </div>
 

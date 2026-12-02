@@ -18,7 +18,7 @@ export default function BookingPlaceholder({ label = "PRENOTA", tone = "wine", c
     <button
       type="button"
       disabled
-      className={`${tones[tone]} font-sans font-semibold uppercase tracking-[0.2em] px-10 py-4 rounded-[var(--radius-btn)] shadow-md opacity-75 cursor-not-allowed select-none ${className}`}
+      className={`${tones[tone]} font-sans font-semibold tracking-wide px-10 py-4 rounded-[var(--radius-btn)] shadow-md opacity-75 cursor-not-allowed select-none ${className}`}
     >
       {label}
     </button>

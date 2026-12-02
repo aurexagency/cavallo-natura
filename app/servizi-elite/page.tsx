@@ -6,7 +6,7 @@ import ServiceDetailsModal, { type ServiceDetails } from '@/components/ui/Servic
 // 1. SEO on-page: Metadata mirati a un pubblico high-ticket
 export const metadata: Metadata = {
   title: 'Servizi Elite a Cavallo: Proposte di Matrimonio e Shooting in Maremma',
-  description: 'Scopri i servizi esclusivi di Cavallo Natura: calici al tramonto in spiaggia, allestimenti romantici per proposte di matrimonio e shooting fotografici professionali.',
+  description: 'Calici al tramonto in spiaggia, proposte di matrimonio a cavallo, servizi fotografici e riprese con drone a Marina di Grosseto.',
 };
 
 // 2. Dati statici tipizzati dei servizi Elite
@@ -27,10 +27,10 @@ const eliteServices: EliteService[] = [
   {
     id: "calici-al-tramonto",
     title: "Calici al Tramonto",
-    description: "Concediti il lusso di un brindisi esclusivo in riva al mare mentre il sole scompare all'orizzonte. Un'esperienza sensoriale unica dove il profumo della salsedine, la maestosità dei nostri cavalli e il fresco drink che hai scelto si fondono in un momento di pura magia.",
+    description: "Raggiungi a cavallo la riva del mare e brinda al tramonto con il drink che hai scelto. La passeggiata dura 2 ore e 45 minuti e parte dalla pineta.",
     imageSrc: "/servizi-elite/calici-al-tramonto.jpg",
     imageAlt: "Brindisi elegante al tramonto in spiaggia con cavalli sullo sfondo",
-    ctaText: "Prenota",
+    ctaText: "Prenota l'esperienza",
     href: "/contatti?servizio=calici-tramonto",
     details: {
       percorso: "In riva al mare al tramonto",
@@ -52,31 +52,31 @@ const eliteServices: EliteService[] = [
   {
     id: "proposte-matrimonio",
     title: "Proposte di Matrimonio",
-    description: "Sorprendi chi ami con una dichiarazione indimenticabile. Curiamo ogni minimo dettaglio, dagli allestimenti romantici e riservati sulla sabbia, fino ai percorsi personalizzati al passo, per fare da cornice perfetta al vostro 'Sì' immersi nell'incanto della Maremma.",
+    description: "Organizziamo la tua proposta di matrimonio a cavallo: un allestimento riservato sulla sabbia e un percorso personalizzato, tutto al passo.",
     imageSrc: "/servizi-elite/matrimonio.jpg",
     imageAlt: "Romantica e lussuosa proposta di matrimonio in spiaggia al tramonto",
-    ctaText: "Prenota",
+    ctaText: "Prenota l'esperienza",
     href: "/contatti?servizio=matrimonio",
     detailsHref: "/servizi-elite/proposte-matrimonio",
   },
   {
     id: "servizi-fotografici",
     title: "Servizi Fotografici",
-    description: "Cattura l'essenza dell'eleganza attraverso l'obiettivo. Mettiamo a disposizione i nostri magnifici esemplari per shooting professionali, fashion editorial e ritratti d'autore, sfruttando la luce impareggiabile e gli scenari mozzafiato della costa tirrenica.",
+    description: "I nostri cavalli per servizi fotografici professionali: shooting, fashion editorial e ritratti, sulla costa tirrenica.",
     imageSrc: "/servizi-elite/servizio-fotografico.jpg",
     imageAlt: "Shooting fotografico professionale con cavallo andaluso sulla spiaggia",
-    ctaText: "Prenota",
+    ctaText: "Prenota l'esperienza",
     href: "/contatti?servizio=shooting",
     detailsHref: "/gallery#servizio-fotografico",
-    detailsText: "Guarda la Gallery",
+    detailsText: "Vedi la gallery",
   },
   {
     id: "sky-experience",
     title: "Sky Experience",
-    description: "Un'emozione vista dall'alto. Vivi una passeggiata privata a cavallo tra la pineta del Tombolo e la spiaggia di Marina di Grosseto, mentre un drone immortala ogni istante con spettacolari riprese aeree: il modo più bello per trasformare la tua passeggiata in un ricordo indimenticabile.",
+    description: "Una passeggiata privata a cavallo tra la pineta del Tombolo e la spiaggia di Marina di Grosseto, mentre un drone riprende l'uscita dall'alto.",
     imageSrc: "/gallery/in-riva-al-mare/dsc05382.jpg",
     imageAlt: "Passeggiata privata a cavallo sulla spiaggia di Marina di Grosseto al tramonto",
-    ctaText: "Prenota",
+    ctaText: "Prenota l'esperienza",
     href: "/contatti?servizio=sky-experience",
     detailsHref: "/servizi-elite/sky-experience",
   }
@@ -89,14 +89,14 @@ export default function ServiziElitePage() {
       
       {/* Intestazione della Pagina Elite */}
       <header data-reveal className="container mx-auto px-4 md:px-8 py-20 md:py-32 text-center max-w-5xl">
-        <span className="block font-sans text-sm md:text-base text-[var(--color-wine)] mb-6 font-semibold tracking-[0.3em] uppercase">
-          Collezione Esclusiva
+        <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-6 font-medium tracking-wide">
+          Per occasioni speciali
         </span>
         <h1 className="font-display text-5xl md:text-7xl lg:text-8xl text-[var(--color-wine)] leading-tight mb-8">
-          Servizi Elite
+          Servizi elite a cavallo
         </h1>
         <p className="text-xl md:text-2xl text-[var(--color-saddle)] leading-relaxed font-light max-w-3xl mx-auto">
-          Un connubio perfetto tra natura selvaggia ed eleganza senza tempo. Dedicato a chi ricerca istanti straordinari, curati in ogni singolo dettaglio.
+          Calici al tramonto, proposte di matrimonio, servizi fotografici e riprese con drone, a Marina di Grosseto.
         </p>
       </header>
 
@@ -123,10 +123,7 @@ export default function ServiziElitePage() {
                   <div className="flex-1 flex flex-col justify-center max-w-2xl lg:max-w-xl w-full">
                     
                     {/* Elemento Tipografico Decorativo */}
-                    <span className="text-[var(--color-wine)] font-semibold tracking-widest uppercase text-sm mb-8 flex items-center gap-4">
-                      <span className="w-12 h-px bg-[var(--color-wine)] opacity-50 block"></span>
-                      Esperienza n.{index + 1}
-                    </span>
+                    <span className="w-12 h-px bg-[var(--color-wine)] opacity-50 block mb-8" aria-hidden="true"></span>
                     
                     <h2 className="font-display text-4xl md:text-6xl text-[var(--color-wine)] mb-8 leading-tight">
                       {service.title}
@@ -145,7 +142,7 @@ export default function ServiziElitePage() {
                         <ServiceDetailsModal title={service.title} details={service.details} bookingHref={service.href} />
                       ) : (
                       <Button as="link" href={service.detailsHref ?? "#"} variant="outline" size="lg">
-                        {service.detailsText ?? "Scopri i dettagli"}
+                        {service.detailsText ?? "Vedi i dettagli"}
                       </Button>
                       )}
                     </div>

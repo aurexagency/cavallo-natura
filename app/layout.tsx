@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s | Cavallo Natura",
   },
   description:
-    "Scopri Cavallo Natura, il centro equestre immerso nella Maremma Toscana a Marina di Grosseto. Passeggiate a cavallo, servizi élite, pensione equina e molto altro.",
+    "Cavallo Natura è un centro equestre a Marina di Grosseto, in Maremma. Passeggiate a cavallo, servizi elite e pensione per cavalli.",
   keywords: [
     "passeggiate a cavallo Maremma",
     "centro equestre Grosseto",

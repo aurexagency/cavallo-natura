@@ -14,7 +14,7 @@ export interface ExperienceCardProps {
   imageAlt: string;
   /** URL della pagina di dettaglio */
   href: string;
-  /** Etichetta del link CTA (default: "Scopri di più →") */
+  /** Etichetta del link CTA (default: "Vedi i dettagli →") */
   ctaLabel?: string;
   /** Tag opzionale (es. "Elite", "Novità") visualizzato come badge */
   badge?: string;
@@ -42,7 +42,7 @@ export default function ExperienceCard({
   imageSrc,
   imageAlt,
   href,
-  ctaLabel = "Scopri di più →",
+  ctaLabel = "Vedi i dettagli →",
   badge,
 }: ExperienceCardProps) {
   return (

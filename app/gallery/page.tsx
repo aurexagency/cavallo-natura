@@ -5,7 +5,7 @@ import { getPublicImageDimensions } from '@/lib/imageDimensions';
 // Metadati per la SEO (regola HTML5_AND_SEO.MD)
 export const metadata: Metadata = {
   title: 'La Nostra Gallery | Cavallo Natura',
-  description: 'Scopri le meravigliose esperienze a cavallo in Maremma: passeggiate in spiaggia, escursioni in pineta, calici al tramonto e molto altro.',
+  description: 'Foto delle passeggiate a cavallo in Maremma: in spiaggia, in pineta, calici al tramonto e proposte di matrimonio.',
 };
 
 interface GalleryExperience {
@@ -27,21 +27,21 @@ const galleryData: GalleryExperience[] = [
       { src: '/gallery/in-riva-al-mare/dsc04792.jpg', alt: 'Passeggiata in riva al mare con la brezza marina' },
       { src: '/gallery/in-riva-al-mare/dsc04879.jpg', alt: 'Cavalli al passo sulla battigia bagnata dal Mar Tirreno' },
       { src: '/gallery/in-riva-al-mare/dsc04964.jpg', alt: 'Binomio a cavallo in riva al mare al tramonto' },
-      { src: '/gallery/in-riva-al-mare/dsc05294.jpg', alt: 'Emozione unica di cavalcare a pochi passi dalle onde' },
+      { src: '/gallery/in-riva-al-mare/dsc05294.jpg', alt: 'Cavallo e cavaliere a pochi passi dalle onde' },
       { src: '/gallery/in-riva-al-mare/dsc05343.jpg', alt: 'Cavalieri sulla spiaggia dorata di Marina di Grosseto' },
       { src: '/gallery/in-riva-al-mare/dsc05382.jpg', alt: 'Tratto panoramico sul litorale maremmano a cavallo' },
-      { src: '/gallery/in-riva-al-mare/dsc05390.jpg', alt: 'Momento di totale libertà a cavallo sulla spiaggia' },
+      { src: '/gallery/in-riva-al-mare/dsc05390.jpg', alt: 'Cavaliere a cavallo sulla spiaggia' },
       { src: '/gallery/in-riva-al-mare/dsc05522.jpg', alt: 'Riflessi del mare sulla sabbia al passaggio dei cavalli' },
       { src: '/gallery/in-riva-al-mare/dsc05568.jpg', alt: 'Gruppo a cavallo che ammira l\'orizzonte del Tirreno' },
       { src: '/gallery/in-riva-al-mare/dsc05635.jpg', alt: 'Luce dorata del tardo pomeriggio sulla battigia' },
       { src: '/gallery/in-riva-al-mare/dsc05648.jpg', alt: 'Cavalcata panoramica tra le dune e il mare' },
       { src: '/gallery/in-riva-al-mare/dsc05821.jpg', alt: 'Cavalli tranquilli a contatto con l\'acqua del mare' },
-      { src: '/gallery/in-riva-al-mare/dsc05901.jpg', alt: 'Atmosfera magica durante la passeggiata sulla sabbia' },
+      { src: '/gallery/in-riva-al-mare/dsc05901.jpg', alt: 'Passeggiata a cavallo sulla sabbia' },
       { src: '/gallery/in-riva-al-mare/dsc06029.jpg', alt: 'Cavalieri e cavalli in perfetta sintonia sulla costa' },
       { src: '/gallery/in-riva-al-mare/dsc06193.jpg', alt: 'Spazio aperto e natura selvaggia in riva al mare' },
       { src: '/gallery/in-riva-al-mare/dsc06362.jpg', alt: 'Passo cadenzato dei cavalli lungo il bagnasciuga' },
       { src: '/gallery/in-riva-al-mare/dsc06470.jpg', alt: 'Colori caldi del tramonto sulla spiaggia di Marina di Grosseto' },
-      { src: '/gallery/in-riva-al-mare/dsc06487.jpg', alt: 'Un ricordo indimenticabile a cavallo in riva al mare' },
+      { src: '/gallery/in-riva-al-mare/dsc06487.jpg', alt: 'Cavaliere a cavallo in riva al mare' },
       { src: '/gallery/in-riva-al-mare/in-riva-al-mare-1.jpg', alt: 'Passeggiata a cavallo lungo la riva del mare in Maremma' },
       { src: '/gallery/in-riva-al-mare/in-riva-al-mare-2.jpg', alt: 'Cavalli che camminano sulla sabbia dorata con le onde' },
       { src: '/gallery/in-riva-al-mare/in-riva-al-mare-3.jpg', alt: 'Gruppo di cavalieri felici in spiaggia' },
@@ -78,7 +78,7 @@ const galleryData: GalleryExperience[] = [
       { src: '/gallery/matrimonio/matrimonio-1.jpg', alt: 'Romantica proposta di matrimonio a cavallo al tramonto' },
       { src: '/gallery/matrimonio/matrimonio-2.jpg', alt: 'Anello di fidanzamento offerto durante una passeggiata in spiaggia' },
       { src: '/gallery/matrimonio/matrimonio-5.jpg', alt: 'Abbraccio degli innamorati in sella in Maremma' },
-      { src: '/gallery/matrimonio/matrimonio-4.jpg', alt: 'Un ricordo indimenticabile: la proposta tra mare e natura' },
+      { src: '/gallery/matrimonio/matrimonio-4.jpg', alt: 'Proposta di matrimonio tra mare e natura' },
     ]
   },
   {
@@ -97,7 +97,7 @@ const galleryData: GalleryExperience[] = [
     images: [
       { src: "/servizi-elite/calici-al-tramonto.jpg", alt: 'Brindisi con calici di vino al tramonto dopo la cavalcata' },
       { src: '/home/calici-al-tramonto.jpg', alt: 'Aperitivo elegante allestito sulla spiaggia per i cavalieri' },
-      { src: '/images/tramonto-cavallo.jpg', alt: 'Atmosfera magica e relax degustando prodotti tipici' },
+      { src: '/images/tramonto-cavallo.jpg', alt: 'Cavallo al tramonto durante un aperitivo' },
       { src: '/gallery/in-riva-al-mare/in-riva-al-mare-2.jpg', alt: 'Silhouette di calici e cavalli in un tramonto maremmano' },
     ]
   }

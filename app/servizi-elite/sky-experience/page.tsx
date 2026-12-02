@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sky Experience: Passeggiata a Cavallo con Drone in Maremma | Cavallo Natura",
     description:
-      "Un'emozione vista dall'alto: passeggiata privata a cavallo con riprese aeree realizzate con drone.",
+      "Passeggiata privata a cavallo con riprese aeree realizzate con drone.",
     url: "/servizi-elite/sky-experience",
     siteName: siteConfig.name,
     locale: "it_IT",
@@ -76,8 +76,8 @@ export default function SkyExperiencePage() {
 
           <header className="max-w-5xl mx-auto text-center flex flex-col items-center gap-6 mb-16 md:mb-20">
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <span className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] font-semibold text-[var(--color-wine)]">
-                Servizio Elite • Un&apos;emozione vista dall&apos;alto
+              <span className="font-sans text-sm md:text-base tracking-wide font-medium text-[var(--color-wine)]">
+                Servizi elite
               </span>
               <span className="bg-[var(--color-wine)] text-[var(--color-cn-cream)] px-4 py-1 rounded-full text-xs uppercase tracking-widest font-sans font-semibold">
                 Con Servizio Drone
@@ -92,7 +92,7 @@ export default function SkyExperiencePage() {
             </h1>
 
             <p className="text-xl md:text-2xl text-[var(--color-saddle)] leading-relaxed font-light max-w-3xl mx-auto">
-              Passeggiata privata di 2 ore con servizio drone: spettacolari riprese aeree per trasformare la tua passeggiata in un ricordo indimenticabile.
+              Passeggiata privata di 2 ore con servizio drone: video e riprese aeree della tua uscita.
             </p>
           </header>
 
@@ -115,14 +115,14 @@ export default function SkyExperiencePage() {
         <article className="max-w-4xl mx-auto py-16 md:py-24 text-center">
           <div className="w-16 h-px bg-[var(--color-wine)] opacity-50 mx-auto mb-10" aria-hidden="true" />
           <p className="font-display text-2xl md:text-4xl text-[var(--color-wine)] leading-snug mb-8">
-            &ldquo;Vivi un&apos;esperienza unica a cavallo, vista dall&apos;alto.&rdquo;
+            La tua passeggiata a cavallo, ripresa dall&apos;alto.
           </p>
           <p className="text-lg md:text-xl text-[var(--color-saddle)] leading-relaxed font-medium text-justify md:text-center">
-            Cavalca tra la pineta del Tombolo e la spiaggia di Marina di Grosseto, mentre un drone realizza spettacolari riprese aeree della tua passeggiata. Video e riprese sono inclusi nel servizio.
+            Si cavalca tra la pineta del Tombolo e la spiaggia di Marina di Grosseto, mentre un drone riprende la passeggiata dall&apos;alto. Video e riprese sono inclusi nel servizio.
           </p>
 
           <div className="mt-12 flex justify-center">
-            <BookingPlaceholder label="PRENOTA LA SKY EXPERIENCE" />
+            <BookingPlaceholder label="Prenota la Sky Experience" />
           </div>
         </article>
       </section>
@@ -169,13 +169,13 @@ export default function SkyExperiencePage() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Prenota o richiedi dettagli su WhatsApp per la Sky Experience"
-              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-[var(--radius-btn)] bg-[var(--color-pine)] text-white font-semibold tracking-wide uppercase text-sm shadow-md transition-[transform,box-shadow,background-color] duration-300 hover:bg-[var(--color-wine)] hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-pine)]"
+              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-[var(--radius-btn)] bg-[var(--color-pine)] text-white font-semibold tracking-wide text-sm shadow-md transition-[transform,box-shadow,background-color] duration-300 hover:bg-[var(--color-wine)] hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-pine)]"
             >
               <WhatsAppIcon className="w-5 h-5" />
-              Disponibilità Sky Experience
+              Verifica la disponibilità
             </a>
             <Button as="link" href={BOOKING_HREF} variant="outline" size="md">
-              Prenota
+              Prenota la Sky Experience
             </Button>
           </div>
         </div>

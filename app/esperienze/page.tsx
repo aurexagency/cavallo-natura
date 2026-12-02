@@ -3,8 +3,8 @@ import ExperienceCard, { ExperienceCardProps } from "@/components/ui/ExperienceC
 
 // 1. SEO on-page: Esportazione dell'oggetto metadata
 export const metadata: Metadata = {
-  title: "Passeggiate a Cavallo a Marina di Grosseto | Esperienze Cavallo Natura",
-  description: "Scopri le nostre escursioni a cavallo in Maremma: rilassanti passeggiate in riva al mare, avventure nella fresca pineta e percorsi dinamici per esperti.",
+  title: "Passeggiate a Cavallo a Marina di Grosseto | Esperienze",
+  description: "Passeggiate a cavallo a Marina di Grosseto: in pineta, in riva al mare e percorsi per esperti.",
 };
 
 // 2. Struttura Dati Tipizzata: Array di esperienze
@@ -29,17 +29,17 @@ const experiencesData: ExperienceCardProps[] = [
   },
   {
     title: "Per esperti",
-    description: "Un'avventura dinamica pensata per cavalieri provetti. Galoppa in sicurezza sulla spiaggia e metti alla prova le tue abilità in totale sintonia con il cavallo.",
+    description: "Escursioni con passo, trotto e galoppo per chi ha già esperienza, tra pineta e spiaggia.",
     imageSrc: "/esperienze-a-cavallo/foto-pagina-esperti.jpg",
     imageAlt: "Cavaliere esperto al galoppo sulla battigia al tramonto, con il mare e l'orizzonte sullo sfondo",
     href: "/esperienze/per-esperti",
     badge: "Avanzato",
   },
   {
-    title: "I servizi D'elite",
-    description: "",
+    title: "I servizi elite",
+    description: "Calici al tramonto, proposte di matrimonio, servizi fotografici e riprese con drone.",
     imageSrc: "/pagine-servizi/servizio-elite-riquadro.webp",
-    imageAlt: "Servizi d'élite ed esperienze esclusive a cavallo - Cavallo Natura",
+    imageAlt: "Servizi elite a cavallo - Cavallo Natura",
     href: "/servizi-elite",
   }
 ];
@@ -54,14 +54,14 @@ export default function EsperienzePage() {
         
         {/* Intestazione della pagina */}
         <header data-reveal className="max-w-4xl mx-auto text-center mb-20 md:mb-24 flex flex-col gap-4">
-          <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] font-medium tracking-widest uppercase">
-            Vivi la Maremma in sella
+          <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] font-medium tracking-wide">
+            Esperienze a cavallo
           </span>
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl text-[var(--color-wine)] leading-tight">
-            Le Nostre Esperienze
+            Passeggiate a cavallo a Marina di Grosseto
           </h1>
           <p className="text-lg md:text-xl text-[var(--color-saddle)] leading-relaxed font-medium mt-4">
-            Dal relax di una passeggiata ombreggiata in pineta, all'emozione unica di un'escursione in riva al mare. Scegli il percorso che più risuona con il tuo spirito e preparati a vivere un'avventura indimenticabile.
+            Dalla passeggiata a passo in pineta all'escursione in riva al mare, fino ai percorsi per esperti: scegli quello adatto al tuo livello.
           </p>
         </header>
 

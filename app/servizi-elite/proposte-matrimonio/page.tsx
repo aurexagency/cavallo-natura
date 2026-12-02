@@ -12,12 +12,12 @@ import { siteConfig, whatsappLink } from "@/config/site";
 export const metadata: Metadata = {
   title: { absolute: "Proposte di Matrimonio a Cavallo in Maremma | Cavallo Natura" },
   description:
-    "Organizza una proposta di matrimonio indimenticabile a cavallo a Marina di Grosseto. Due itinerari romantici al tramonto tra pineta, spiaggia e brindisi in riva al mare.",
+    "Organizza una proposta di matrimonio a cavallo a Marina di Grosseto. Due itinerari al tramonto tra pineta, spiaggia e brindisi in riva al mare.",
   alternates: { canonical: "/servizi-elite/proposte-matrimonio" },
   openGraph: {
     title: "Proposte di Matrimonio a Cavallo in Maremma | Cavallo Natura",
     description:
-      "Il vostro 'Sì' più emozionante: passeggiate romantiche a cavallo al tramonto, servizio fotografico dedicato e calici in riva al mare.",
+      "Passeggiate a cavallo al tramonto, servizio fotografico dedicato e calici in riva al mare.",
     url: "/servizi-elite/proposte-matrimonio",
     siteName: siteConfig.name,
     locale: "it_IT",
@@ -46,8 +46,8 @@ const proposalPackages: ProposalPackage[] = [
     id: "pineta-e-spiaggia-al-tramonto",
     number: "Opzione 01",
     title: "Pineta e spiaggia al tramonto",
-    tagline: "L'intimità del bosco che si apre sulla distesa dorata della spiaggia",
-    badge: "Classica & Romantica",
+    tagline: "Dalla pineta alla spiaggia, al tramonto",
+    badge: "Pineta e spiaggia",
     percorso: "Pineta e 2 km di spiaggia al tramonto",
     durata: "2 ore e 45 minuti",
     informazioni: [
@@ -71,8 +71,8 @@ const proposalPackages: ProposalPackage[] = [
     id: "percorso-panoramico-natura",
     number: "Opzione 02",
     title: "Percorso panoramico immerso nella natura",
-    tagline: "Un'avventura esclusiva tra panorami incontaminati e brindisi al tramonto",
-    badge: "Con Aperitivo al Tramonto",
+    tagline: "Percorso panoramico con aperitivo al tramonto",
+    badge: "Con aperitivo",
     percorso: "Percorso panoramico immerso nella natura",
     durata: "3 ore e 30 minuti",
     informazioni: [
@@ -129,10 +129,10 @@ export default function ProposteMatrimonioPage() {
           <header data-reveal className="max-w-5xl mx-auto text-center flex flex-col items-center gap-6 mb-16 md:mb-20">
             <div className="flex flex-wrap items-center justify-center gap-3">
               <span className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] font-semibold text-[var(--color-wine)]">
-                Servizio Elite • Maremma Romantica
+                Servizi elite
               </span>
               <span className="bg-[var(--color-wine)] text-[var(--color-cn-cream)] px-4 py-1 rounded-full text-xs uppercase tracking-widest font-sans font-semibold">
-                Esperienza d&apos;Autore
+                Per coppie
               </span>
             </div>
 
@@ -144,7 +144,7 @@ export default function ProposteMatrimonioPage() {
             </h1>
 
             <p className="text-xl md:text-2xl text-[var(--color-saddle)] leading-relaxed font-light max-w-3xl mx-auto">
-              Il vostro &ldquo;Sì&rdquo; più emozionante: il ritmo calmo del cavallo, la brezza che accarezza la costa e il sole che scompare all&apos;orizzonte mentre dichiarate il vostro amore.
+              Una proposta di matrimonio a cavallo, sulla costa di Marina di Grosseto, al tramonto e con servizio fotografico.
             </p>
           </header>
 
@@ -167,19 +167,19 @@ export default function ProposteMatrimonioPage() {
         <article data-reveal className="max-w-4xl mx-auto py-16 md:py-24 text-center">
           <div className="w-16 h-px bg-[var(--color-wine)] opacity-50 mx-auto mb-10" aria-hidden="true" />
           <p className="font-display text-2xl md:text-4xl text-[var(--color-wine)] leading-snug mb-8">
-            &ldquo;Curiamo ogni istante con discrezione assoluta per trasformare la vostra dichiarazione in una favola reale.&rdquo;
+            Ogni uscita è privata e concordata nei dettagli prima della partenza.
           </p>
           <div className="text-lg md:text-xl text-[var(--color-saddle)] leading-relaxed flex flex-col gap-6 font-medium text-justify md:text-center">
             <p>
-              Sappiamo quanto sia prezioso questo momento. Per questo motivo, ogni uscita è completamente privata e concordata nei minimi dettagli prima della partenza: dalla sincronizzazione dell&apos;istante della proposta con la luce perfetta del tramonto, alla presenza silenziosa del fotografo sulla spiaggia.
+              Scegliamo insieme l&apos;orario della proposta in base alla luce del tramonto. Sulla spiaggia c&apos;è un fotografo, che lavora in modo discreto.
             </p>
             <p>
-              Abbiamo pensato a <strong>due percorsi dedicati</strong> per soddisfare il vostro desiderio di romanticismo: un itinerario che unisce la pineta alla spiaggia con shooting incluso, e un percorso panoramico più esteso impreziosito da un aperitivo romantico in riva al mare.
+              Ci sono <strong>due percorsi</strong>: uno che unisce la pineta alla spiaggia, con servizio fotografico incluso, e uno panoramico più lungo, con aperitivo in riva al mare.
             </p>
           </div>
 
           <div className="mt-12 flex justify-center">
-            <BookingPlaceholder label="PRENOTA LA PROPOSTA" />
+            <BookingPlaceholder label="Prenota la proposta" />
           </div>
         </article>
       </section>
@@ -246,13 +246,13 @@ export default function ProposteMatrimonioPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Prenota o richiedi dettagli su WhatsApp per ${pkg.title}`}
-                    className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-[var(--radius-btn)] bg-[var(--color-pine)] text-white font-semibold tracking-wide uppercase text-sm shadow-md transition-[transform,box-shadow,background-color] duration-300 hover:bg-[var(--color-wine)] hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-pine)]"
+                    className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-[var(--radius-btn)] bg-[var(--color-pine)] text-white font-semibold tracking-wide text-sm shadow-md transition-[transform,box-shadow,background-color] duration-300 hover:bg-[var(--color-wine)] hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-pine)]"
                   >
                     <WhatsAppIcon className="w-5 h-5" />
                     Disponibilità &ldquo;{pkg.title}&rdquo;
                   </a>
                   <Button as="link" href={`/contatti?servizio=matrimonio&opzione=${pkg.id}`} variant="outline" size="md">
-                    Richiedi Preventivo
+                    Richiedi un preventivo
                   </Button>
                 </div>
               </div>
@@ -266,10 +266,10 @@ export default function ProposteMatrimonioPage() {
         <div className="container mx-auto max-w-6xl">
           <header data-reveal className="max-w-3xl mx-auto text-center mb-16 md:mb-20 flex flex-col gap-4">
             <span className="font-sans text-xs uppercase tracking-[0.25em] font-semibold text-[var(--color-wine)]">
-              Scatti d&apos;Amore
+              Gallery
             </span>
             <h2 id="gallery-heading" className="font-display text-4xl md:text-6xl text-[var(--color-wine)] leading-tight">
-              Momenti che Restano per Sempre
+              Le foto delle proposte
             </h2>
           </header>
 
@@ -299,14 +299,14 @@ export default function ProposteMatrimonioPage() {
       >
         <div className="max-w-3xl mx-auto flex flex-col items-center gap-8">
           <span className="font-sans text-xs uppercase tracking-[0.25em] font-semibold text-[var(--color-cn-gold)]">
-            Organizzazione Su Misura
+            Organizzazione
           </span>
           <h2 id="cta-heading" className="font-display text-4xl md:text-6xl text-white leading-tight">
-            Progettiamo Insieme la Sorpresa
+            Organizziamo insieme la proposta
           </h2>
           <p className="text-lg md:text-xl leading-relaxed text-[var(--color-cn-sand-lt)]">
-            Hai in mente un allestimento speciale, un mazzo di fiori all&apos;arrivo o dettagli particolari?
-            Parla direttamente con noi: sapremo consigliarti l&apos;orario migliore per la luce e gestire la sorpresa in totale riservatezza.
+            Hai in mente un allestimento speciale, un mazzo di fiori all&apos;arrivo o altri dettagli?
+            Scrivici: ti consigliamo l&apos;orario migliore per la luce e organizziamo tutto in modo riservato.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-4 w-full sm:w-auto">
@@ -316,10 +316,10 @@ export default function ProposteMatrimonioPage() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Contattaci su WhatsApp per organizzare la proposta di matrimonio"
-              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3 rounded-[var(--radius-btn)] bg-[var(--color-cn-gold)] text-[var(--color-cn-charcoal)] font-semibold tracking-wide uppercase text-base shadow-lg transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3 rounded-[var(--radius-btn)] bg-[var(--color-cn-gold)] text-[var(--color-cn-charcoal)] font-semibold tracking-wide text-base shadow-lg transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none motion-reduce:hover:translate-y-0"
             >
               <WhatsAppIcon className="w-5 h-5" />
-              Parla con Noi su WhatsApp
+              Scrivici su WhatsApp
             </a>
             <Button
               as="link"
@@ -328,7 +328,7 @@ export default function ProposteMatrimonioPage() {
               size="lg"
               className="w-full sm:w-auto !border-white !text-white hover:!bg-white hover:!text-[var(--color-pine)] before:!bg-white"
             >
-              RICHIEDI INFORMAZIONI
+              Chiedi informazioni
             </Button>
           </div>
         </div>

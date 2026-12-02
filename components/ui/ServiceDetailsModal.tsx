@@ -46,7 +46,7 @@ function DetailBlock({ label, children }: { label: string; children: React.React
 export default function ServiceDetailsModal({
   title,
   details,
-  triggerLabel = "Scopri i dettagli",
+  triggerLabel = "Vedi i dettagli",
   bookingHref,
 }: ServiceDetailsModalProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -148,7 +148,7 @@ export default function ServiceDetailsModal({
           {bookingHref && (
             <footer className="flex flex-wrap items-center justify-end gap-4 px-6 py-5 md:px-10 border-t border-[var(--color-saddle)]/10 bg-[var(--color-sand)]">
               <Button as="link" href={bookingHref} variant="primary" size="md">
-                Prenota
+                Prenota l'esperienza
               </Button>
             </footer>
           )}

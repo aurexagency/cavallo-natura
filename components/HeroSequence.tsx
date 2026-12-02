@@ -170,7 +170,7 @@ export default function HeroSequence() {
             className="!border-white !text-white hover:!bg-white hover:!text-[var(--color-saddle)] tracking-wider drop-shadow-md"
             size="lg"
           >
-            SCOPRI LE ESPERIENZE
+            Vedi le esperienze
           </Button>
         </div>
       </div>
