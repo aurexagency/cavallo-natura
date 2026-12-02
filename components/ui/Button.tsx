@@ -73,11 +73,13 @@ function buildClassName(variant: Variant, size: Size, extra = ""): string {
     "inline-flex items-center justify-center gap-2",
     "font-semibold tracking-wide",
     "rounded-[var(--radius-btn)]",
-    // Transizione per translate + shadow; il fill ::before è gestito dal CSS
-    "transition-[transform,box-shadow,color] duration-300 ease-out",
+    // Lift e pressione rapidi (160ms), ombra e colore più morbidi (300ms).
+    // Tailwind v4 usa le proprietà `translate` e `scale`, non `transform`.
+    // Il fill ::before è gestito dal CSS
+    "[transition-property:translate,scale,box-shadow,color] [transition-duration:160ms,160ms,300ms,300ms] [transition-timing-function:cubic-bezier(0.23,1,0.32,1)]",
     "cursor-pointer select-none",
     "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3",
-    "active:translate-y-0 active:shadow-none",
+    "active:translate-y-0 active:scale-[0.97] active:shadow-none motion-reduce:active:scale-100",
     // Variant & size
     variantStyles[variant],
     sizeStyles[size],

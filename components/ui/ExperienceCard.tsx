@@ -46,7 +46,7 @@ export default function ExperienceCard({
   badge,
 }: ExperienceCardProps) {
   return (
-    <article
+    <article data-reveal
       className={[
         "group flex flex-col",
         "bg-white overflow-hidden",

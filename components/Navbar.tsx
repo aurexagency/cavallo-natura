@@ -227,7 +227,7 @@ export default function Navbar() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Contattaci su WhatsApp"
-          className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium text-white bg-[#25D366] hover:opacity-90 shrink-0 transition-opacity duration-200"
+          className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium text-white bg-[#25D366] hover:opacity-90 active:scale-[0.97] motion-reduce:active:scale-100 shrink-0 [transition-property:opacity,scale] duration-[160ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
         >
           <WhatsAppIcon className="w-5 h-5" />
           <span className="hidden sm:inline">WhatsApp</span>
@@ -240,16 +240,23 @@ export default function Navbar() {
         Sfondo scuro semitrasparente + blur per coerenza col tema dark.
       */}
       <div
-        className={`lg:hidden fixed inset-0 z-40 bg-neutral-950/95 backdrop-blur-md transition-transform duration-300 ease-in-out pt-[64px] ${
-          isMobileMenuOpen ? "translate-y-0" : "-translate-y-full"
+        className={`lg:hidden fixed inset-0 z-40 bg-neutral-950/95 backdrop-blur-md transition-transform ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:duration-150 pt-[64px] ${
+          isMobileMenuOpen ? "translate-y-0 duration-[400ms]" : "-translate-y-full duration-[250ms]"
         }`}
       >
         <div className="h-full overflow-y-auto px-4 py-6 sm:px-6 pb-24">
           <ul className="flex flex-col gap-2" role="list">
-            {mainNavLinks.map(({ href, label }) => {
+            {mainNavLinks.map(({ href, label }, index) => {
               const isActive = pathname === href;
               return (
-                <li key={href}>
+                <li
+                  key={href}
+                  // Link a scalini di 40ms (partono 120ms dopo l'apertura); in chiusura escono insieme
+                  style={{ transitionDelay: isMobileMenuOpen ? `${120 + index * 40}ms` : "0ms" }}
+                  className={`transition-[opacity,translate] duration-[300ms] ease-[cubic-bezier(0.23,1,0.32,1)] motion-reduce:transition-none ${
+                    isMobileMenuOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
+                  }`}
+                >
                   <Link
                     href={href}
                     className={`block px-5 py-4 text-xl font-display font-medium rounded-2xl transition-colors duration-200 ${

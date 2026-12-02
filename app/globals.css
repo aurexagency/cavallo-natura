@@ -44,6 +44,60 @@
   }
 }
 
+/* ─── Rivelazione allo scroll ───────────────────────────────────────────────
+   Stato iniziale impostato qui (solo con JS attivo) per evitare il lampo di
+   contenuto prima dell'idratazione. Lo sblocca components/ScrollReveal.tsx.
+   ───────────────────────────────────────────────────────────────────────── */
+html.js [data-reveal] {
+  opacity: 0;
+}
+
+/* ─── Dialog nativo: entrata/uscita ─────────────────────────────────────────
+   Entra in 220ms (opacity + scale da 0.96, centrato), esce in 160ms.
+   allow-discrete permette di animare anche display/overlay del top layer.
+   ───────────────────────────────────────────────────────────────────────── */
+.cn-dialog,
+.cn-dialog::backdrop {
+  opacity: 0;
+  transition:
+    opacity 160ms ease-out,
+    scale 160ms ease-out,
+    overlay 160ms allow-discrete,
+    display 160ms allow-discrete;
+}
+
+.cn-dialog {
+  scale: 0.96;
+}
+
+.cn-dialog[open],
+.cn-dialog[open]::backdrop {
+  opacity: 1;
+  transition-duration: 220ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.cn-dialog[open] {
+  scale: 1;
+}
+
+@starting-style {
+  .cn-dialog[open],
+  .cn-dialog[open]::backdrop {
+    opacity: 0;
+  }
+  .cn-dialog[open] {
+    scale: 0.96;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cn-dialog {
+    scale: 1;
+    transition-duration: 120ms;
+  }
+}
+
 /* ─── Button: animated fill ─────────────────────────────────────────────────
    Pseudo-elemento ::before che scorre da sinistra a destra al passaggio del
    mouse. Usato da .btn-fill-primary e .btn-fill-outline.
@@ -65,7 +119,7 @@
     inset: 0;
     z-index: -1;
     transform: translateX(-102%);
-    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: transform 0.25s cubic-bezier(0.23, 1, 0.32, 1);
   }
 
   .btn-animated:hover::before,

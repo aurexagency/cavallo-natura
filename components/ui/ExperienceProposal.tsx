@@ -51,7 +51,7 @@ export default function ExperienceProposal({ proposal, index, bgClass, lead }: E
         {lead}
 
         {/* Intestazione */}
-        <header className="max-w-4xl mx-auto text-center mb-12 md:mb-16 flex flex-col items-center gap-4">
+        <header data-reveal className="max-w-4xl mx-auto text-center mb-12 md:mb-16 flex flex-col items-center gap-4">
           <div className="flex flex-wrap items-center justify-center gap-3">
             <span className="font-sans text-xs uppercase tracking-[0.25em] font-semibold text-[var(--color-wine)]">
               {proposal.number}

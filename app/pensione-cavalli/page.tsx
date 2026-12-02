@@ -49,7 +49,7 @@ export default function PensioneCavalliPage() {
     <div className="min-h-screen bg-[var(--color-sand)] pt-32 overflow-x-hidden flex flex-col">
       
       {/* HERO SECTION: Intro rassicurante e accogliente */}
-      <section className="container mx-auto px-4 md:px-8 py-20 md:py-32 max-w-5xl text-center">
+      <section data-reveal className="container mx-auto px-4 md:px-8 py-20 md:py-32 max-w-5xl text-center">
         <span className="block font-sans text-sm md:text-base text-[var(--color-wine)] mb-6 font-semibold tracking-[0.2em] uppercase">
           La Casa per il Tuo Cavallo
         </span>
@@ -63,7 +63,7 @@ export default function PensioneCavalliPage() {
 
       {/* MEDIA PERFORMANCE: Immagine evocativa ad alte performance (Zero CLS) */}
       <section className="container mx-auto px-4 md:px-8 pb-24 md:pb-32">
-        <div className="relative w-full aspect-video md:aspect-[21/9] rounded-[var(--radius-card)] overflow-hidden shadow-2xl">
+        <div data-reveal className="relative w-full aspect-video md:aspect-[21/9] rounded-[var(--radius-card)] overflow-hidden shadow-2xl">
           <Image
             src="/pensione-per-cavalli/pensione-per-cavalli.jpg" // Immagine reale inserita
             alt="Splendido cavallo sereno che pascola in un ampio paddock verde in Maremma"
@@ -79,7 +79,7 @@ export default function PensioneCavalliPage() {
       <section className="bg-[var(--color-cn-cream)] py-24 md:py-40">
         <div className="container mx-auto px-4 md:px-8">
           
-          <header className="text-center mb-16 md:mb-24">
+          <header data-reveal className="text-center mb-16 md:mb-24">
             <span className="block font-sans text-lg text-[var(--color-wine)] mb-4 font-medium tracking-wide">
               I Servizi Inclusi
             </span>
@@ -90,7 +90,7 @@ export default function PensioneCavalliPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 max-w-6xl mx-auto">
             {pensionServices.map((service) => (
-              <article 
+              <article data-reveal 
                 key={service.id} 
                 className="bg-[var(--color-sand)] p-10 md:p-12 rounded-[var(--radius-card)] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col gap-6"
               >
@@ -112,8 +112,8 @@ export default function PensioneCavalliPage() {
       {/* SEZIONE FILOSOFIA: Blocco ampio e arioso dedicato all'etica */}
       <section className="py-24 md:py-40 relative">
         <div className="container mx-auto px-4 md:px-8">
-          <article className="max-w-4xl mx-auto flex flex-col gap-10 md:gap-12">
-            <header className="text-center">
+          <article data-reveal className="max-w-4xl mx-auto flex flex-col gap-10 md:gap-12">
+            <header data-reveal className="text-center">
               <span className="text-[var(--color-wine)] font-semibold tracking-[0.2em] uppercase text-sm mb-4 block">
                 Etica e Rispetto
               </span>

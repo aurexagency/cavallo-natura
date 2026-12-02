@@ -58,20 +58,20 @@ export default function HomePage() {
           <article className="max-w-4xl mx-auto text-center flex flex-col items-center">
             
             {/* Divisore decorativo d'eleganza */}
-            <div className="w-16 h-px bg-[var(--color-wine)] opacity-50 mb-8" aria-hidden="true" />
+            <div data-reveal-line className="w-16 h-px bg-[var(--color-wine)] opacity-50 mb-8" aria-hidden="true" />
 
-            <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] font-medium tracking-wide mb-4">
+            <span data-reveal data-reveal-delay="0.1" className="block font-sans text-lg md:text-xl text-[var(--color-wine)] font-medium tracking-wide mb-4">
               La tua avventura inizia qui
             </span>
-            <h2 className="font-display text-4xl md:text-6xl lg:text-7xl font-semibold mb-8 text-[var(--color-wine)] leading-tight">
+            <h2 data-reveal data-reveal-delay="0.18" className="font-display text-4xl md:text-6xl lg:text-7xl font-semibold mb-8 text-[var(--color-wine)] leading-tight">
               Passeggiate a Cavallo in Maremma
             </h2>
 
-            <p className="text-lg md:text-xl leading-relaxed mb-12 text-[var(--color-saddle)] font-medium">
+            <p data-reveal data-reveal-delay="0.28" className="text-lg md:text-xl leading-relaxed mb-12 text-[var(--color-saddle)] font-medium">
               Il nostro obiettivo è offrirti escursioni autentiche, sicure e nel pieno rispetto dell'ambiente e del benessere animale. Uniamo competenza tecnica ad un amore profondo per il territorio: ogni percorso è un invito a rallentare e riscoprire la natura incontaminata, tra pinete ombrose e spiagge dorate.
             </p>
 
-            <div className="flex flex-wrap items-center justify-center gap-6">
+            <div data-reveal data-reveal-delay="0.4" className="flex flex-wrap items-center justify-center gap-6">
               <Button as="link" href="/esperienze" variant="primary" size="lg">
                 Esplora le Esperienze
               </Button>
@@ -89,7 +89,7 @@ export default function HomePage() {
           <div className="container mx-auto px-4 md:px-8">
             
             {/* Intestazione Sezione */}
-            <header className="text-center mb-16 md:mb-24 flex flex-col items-center">
+            <header data-reveal className="text-center mb-16 md:mb-24 flex flex-col items-center">
               <span className="block font-sans text-sm md:text-base text-[var(--color-wine)] font-semibold tracking-widest uppercase mb-4">
                 Cosa Offriamo
               </span>
@@ -109,7 +109,7 @@ export default function HomePage() {
             </div>
 
             {/* Call to action Finale */}
-            <div className="text-center mt-16 md:mt-24">
+            <div data-reveal className="text-center mt-16 md:mt-24">
               <Button as="link" href="/esperienze" variant="outline" size="lg">
                 Vedi tutte le esperienze →
               </Button>

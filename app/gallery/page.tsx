@@ -138,7 +138,7 @@ export default async function GalleryPage() {
       
       {/* Intestazione Globale */}
       <div className="container mx-auto px-4 md:px-8">
-        <h1 className="font-[family-name:var(--font-display)] text-5xl md:text-7xl lg:text-8xl font-semibold text-[var(--color-wine)] text-center mb-24 md:mb-40 leading-tight tracking-wide">
+        <h1 data-reveal className="font-[family-name:var(--font-display)] text-5xl md:text-7xl lg:text-8xl font-semibold text-[var(--color-wine)] text-center mb-24 md:mb-40 leading-tight tracking-wide">
           La Nostra Gallery
         </h1>
       </div>
@@ -147,7 +147,7 @@ export default async function GalleryPage() {
       <div className="flex flex-col gap-32 md:gap-40 lg:gap-48">
         {galleryWithSizes.map((experience) => (
           <section key={experience.id} id={experience.id} className="w-full relative scroll-mt-32">
-            <div className="container mx-auto px-4 md:px-8 mb-10 md:mb-16">
+            <div data-reveal className="container mx-auto px-4 md:px-8 mb-10 md:mb-16">
               <h2 className="font-[family-name:var(--font-display)] text-3xl md:text-5xl text-[var(--color-saddle)] font-medium tracking-wide">
                 {experience.title}
               </h2>

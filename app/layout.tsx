@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ScrollReveal from "@/components/ScrollReveal";
 import "./globals.css";
 
 // ─── Google Fonts ──────────────────────────────────────────────────────────────
@@ -53,9 +54,15 @@ export default function RootLayout({
     <html
       lang="it"
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
       className={`${playfairDisplay.variable} ${inter.variable}`}
     >
+      <head>
+        {/* Abilita lo stato iniziale delle rivelazioni solo se il JS è attivo */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+      </head>
       <body className="min-h-screen flex flex-col antialiased">
+        <ScrollReveal />
         {/* ── Sticky top navigation ── */}
         <Navbar />
 

@@ -126,7 +126,7 @@ export default function ProposteMatrimonioPage() {
             </Link>
           </nav>
 
-          <header className="max-w-5xl mx-auto text-center flex flex-col items-center gap-6 mb-16 md:mb-20">
+          <header data-reveal className="max-w-5xl mx-auto text-center flex flex-col items-center gap-6 mb-16 md:mb-20">
             <div className="flex flex-wrap items-center justify-center gap-3">
               <span className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] font-semibold text-[var(--color-wine)]">
                 Servizio Elite • Maremma Romantica
@@ -164,7 +164,7 @@ export default function ProposteMatrimonioPage() {
 
       {/* ── Sezione 2: Racconto Narrativo & Riservatezza ── */}
       <section aria-label="Dettagli e riservatezza dell'esperienza" className="px-4 md:px-8">
-        <article className="max-w-4xl mx-auto py-16 md:py-24 text-center">
+        <article data-reveal className="max-w-4xl mx-auto py-16 md:py-24 text-center">
           <div className="w-16 h-px bg-[var(--color-wine)] opacity-50 mx-auto mb-10" aria-hidden="true" />
           <p className="font-display text-2xl md:text-4xl text-[var(--color-wine)] leading-snug mb-8">
             &ldquo;Curiamo ogni istante con discrezione assoluta per trasformare la vostra dichiarazione in una favola reale.&rdquo;
@@ -200,7 +200,7 @@ export default function ProposteMatrimonioPage() {
             >
               <div className="container mx-auto max-w-6xl">
                 {/* Intestazione della Passeggiata */}
-                <header className="max-w-3xl mx-auto text-center mb-16 md:mb-20 flex flex-col items-center gap-4">
+                <header data-reveal className="max-w-3xl mx-auto text-center mb-16 md:mb-20 flex flex-col items-center gap-4">
                   <div className="flex items-center gap-3">
                     <span className="font-sans text-xs uppercase tracking-[0.25em] font-semibold text-[var(--color-wine)]">
                       {pkg.number}
@@ -264,7 +264,7 @@ export default function ProposteMatrimonioPage() {
       {/* ── Sezione 4: Galleria Fotografica Romantica ── */}
       <section aria-labelledby="gallery-heading" className="bg-[var(--color-cn-cream)] py-24 md:py-36 px-4 md:px-8 border-t border-[var(--color-saddle)]/10">
         <div className="container mx-auto max-w-6xl">
-          <header className="max-w-3xl mx-auto text-center mb-16 md:mb-20 flex flex-col gap-4">
+          <header data-reveal className="max-w-3xl mx-auto text-center mb-16 md:mb-20 flex flex-col gap-4">
             <span className="font-sans text-xs uppercase tracking-[0.25em] font-semibold text-[var(--color-wine)]">
               Scatti d&apos;Amore
             </span>

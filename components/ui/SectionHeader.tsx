@@ -8,7 +8,7 @@ interface SectionHeaderProps {
 /** Intestazione standard di sezione: occhiello maiuscolo + titolo serif. */
 export default function SectionHeader({ id, eyebrow, title }: SectionHeaderProps) {
   return (
-    <header className="max-w-3xl mx-auto text-center mb-12 md:mb-16 flex flex-col gap-3">
+    <header data-reveal className="max-w-3xl mx-auto text-center mb-12 md:mb-16 flex flex-col gap-3">
       <span className="font-sans text-xs md:text-sm uppercase tracking-[0.2em] font-medium text-[var(--color-wine)]">
         {eyebrow}
       </span>

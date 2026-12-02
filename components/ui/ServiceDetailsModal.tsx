@@ -95,7 +95,7 @@ export default function ServiceDetailsModal({
           // Il click sul backdrop ha come target il <dialog> stesso
           if (event.target === event.currentTarget) close();
         }}
-        className="m-auto w-[calc(100%-2rem)] max-w-3xl max-h-[88vh] p-0 overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-cn-cream)] text-[var(--color-saddle)] shadow-2xl border border-[var(--color-saddle)]/15 backdrop:bg-[var(--color-cn-charcoal)]/70 backdrop:backdrop-blur-sm"
+        className="cn-dialog m-auto w-[calc(100%-2rem)] max-w-3xl max-h-[88vh] p-0 overflow-hidden rounded-[var(--radius-card)] bg-[var(--color-cn-cream)] text-[var(--color-saddle)] shadow-2xl border border-[var(--color-saddle)]/15 backdrop:bg-[var(--color-cn-charcoal)]/70 backdrop:backdrop-blur-sm"
       >
         <div className="relative flex flex-col max-h-[88vh]">
           {/* Intestazione */}

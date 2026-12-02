@@ -37,6 +37,21 @@ export default function GalleryCarousel({ images }: GalleryCarouselProps) {
 
   // Stato per la gestione della Lightbox
   const [selectedImage, setSelectedImage] = useState<ImageType | null>(null);
+  // `visible` guida la transizione: l'overlay resta montato 150ms in uscita
+  const [lightboxVisible, setLightboxVisible] = useState(false);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const openLightbox = (image: ImageType) => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    setSelectedImage(image);
+    // Due frame: il nodo deve essere dipinto nello stato iniziale prima di animare
+    requestAnimationFrame(() => requestAnimationFrame(() => setLightboxVisible(true)));
+  };
+
+  const closeLightbox = () => {
+    setLightboxVisible(false);
+    closeTimer.current = setTimeout(() => setSelectedImage(null), 150);
+  };
 
   // Implementazione di GSAP con gestione corretta del lifecycle e memory cleanup automatico
   useGSAP(() => {
@@ -105,7 +120,7 @@ export default function GalleryCarousel({ images }: GalleryCarouselProps) {
   // Accessibilità Lightbox: chiusura con ESC e prevenzione scroll quando aperto
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setSelectedImage(null);
+      if (e.key === 'Escape') closeLightbox();
     };
 
     if (selectedImage) {
@@ -134,11 +149,11 @@ export default function GalleryCarousel({ images }: GalleryCarouselProps) {
             <div
               key={image.src}
               className="gallery-item shrink-0 cursor-pointer group"
-              onClick={() => setSelectedImage(image)}
+              onClick={() => openLightbox(image)}
               role="button"
               tabIndex={0}
               aria-label={`Visualizza ingrandita: ${image.alt}`}
-              onKeyDown={(e) => e.key === 'Enter' && setSelectedImage(image)}
+              onKeyDown={(e) => e.key === 'Enter' && openLightbox(image)}
             >
               {/*
                 Il riquadro si adatta alla foto (w-fit): nessun ritaglio né bande vuote.
@@ -172,8 +187,10 @@ export default function GalleryCarousel({ images }: GalleryCarouselProps) {
       {/* Lightbox Modal (Full Screen Overlay) */}
       {selectedImage && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#2C2416]/95 backdrop-blur-md p-4 md:p-8"
-          onClick={() => setSelectedImage(null)}
+          className={`fixed inset-0 z-50 flex items-center justify-center bg-[#2C2416]/95 backdrop-blur-md p-4 md:p-8 transition-opacity ease-out motion-reduce:transition-none ${
+            lightboxVisible ? "opacity-100 duration-200" : "opacity-0 duration-150"
+          }`}
+          onClick={closeLightbox}
           role="dialog"
           aria-modal="true"
           aria-label="Visualizzatore immagine"
@@ -183,7 +200,7 @@ export default function GalleryCarousel({ images }: GalleryCarouselProps) {
             className="absolute top-6 right-6 md:top-10 md:right-10 text-[var(--color-sand)] p-3 hover:bg-white/10 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--color-sand)] z-[60]"
             onClick={(e) => {
               e.stopPropagation();
-              setSelectedImage(null);
+              closeLightbox();
             }}
             aria-label="Chiudi galleria"
           >
@@ -195,7 +212,9 @@ export default function GalleryCarousel({ images }: GalleryCarouselProps) {
 
           {/* Immagine ingrandita */}
           <div
-            className="relative w-full max-w-7xl h-[85vh] md:h-[90vh]"
+            className={`relative w-full max-w-7xl h-[85vh] md:h-[90vh] transition-[opacity,scale] ease-[cubic-bezier(0.23,1,0.32,1)] motion-reduce:transition-none ${
+              lightboxVisible ? "opacity-100 scale-100 duration-[250ms]" : "opacity-0 scale-[0.96] duration-150"
+            }`}
             onClick={(e) => e.stopPropagation()} // Previene la chiusura cliccando sulla foto stessa
           >
             <Image

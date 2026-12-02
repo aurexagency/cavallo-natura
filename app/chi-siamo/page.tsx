@@ -14,8 +14,8 @@ export default function ChiSiamoPage() {
       
       {/* SEZIONE 1: Una famiglia, una passione */}
       <section className="container mx-auto px-4 md:px-8">
-        <article className="max-w-4xl mx-auto flex flex-col gap-8 md:gap-10">
-          <header>
+        <article data-reveal className="max-w-4xl mx-auto flex flex-col gap-8 md:gap-10">
+          <header data-reveal>
             <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-3 font-medium tracking-wide">
               Una famiglia, una passione:
             </span>
@@ -45,12 +45,12 @@ export default function ChiSiamoPage() {
       {/* SEZIONE 2: Centro Equestre Grosseto (Sfondo a contrasto crema) */}
       <section className="bg-[var(--color-cn-cream)] py-24 md:py-32 lg:py-40 relative">
         <div className="container mx-auto px-4 md:px-8 text-center">
-          <article className="max-w-5xl mx-auto flex flex-col items-center gap-8 md:gap-12">
+          <article data-reveal className="max-w-5xl mx-auto flex flex-col items-center gap-8 md:gap-12">
             
             {/* Divisore decorativo (l'icona andrà reinserita quando sarà disponibile il file) */}
             <div className="w-16 h-px bg-[var(--color-wine)] opacity-50 mb-2" aria-hidden="true" />
             
-            <header className="flex flex-col items-center gap-3 w-full">
+            <header data-reveal className="flex flex-col items-center gap-3 w-full">
               <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] font-medium tracking-wide">
                 Immersi nella natura, guidati dalla passione
               </span>
@@ -76,8 +76,8 @@ export default function ChiSiamoPage() {
 
       {/* SEZIONE 3: Filosofia e approccio */}
       <section className="container mx-auto px-4 md:px-8">
-        <article className="max-w-4xl mx-auto flex flex-col gap-8 md:gap-10">
-          <header>
+        <article data-reveal className="max-w-4xl mx-auto flex flex-col gap-8 md:gap-10">
+          <header data-reveal>
             <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-3 font-medium tracking-wide">
               Un'esperienza lenta, autentica
             </span>
@@ -106,9 +106,9 @@ export default function ChiSiamoPage() {
       {/* SEZIONE 4: Un rifugio di bellezza autentica */}
       <section className="bg-[var(--color-cn-cream)] py-24 md:py-32 lg:py-40">
         <div className="container mx-auto px-4 md:px-8">
-          <article className="max-w-5xl mx-auto flex flex-col gap-16 md:gap-24">
+          <article data-reveal className="max-w-5xl mx-auto flex flex-col gap-16 md:gap-24">
             <div className="max-w-4xl flex flex-col gap-8 md:gap-10">
-              <header>
+              <header data-reveal>
                 <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] mb-3 font-medium tracking-wide">
                   Qui dove natura, persone e animali si incontrano
                 </span>

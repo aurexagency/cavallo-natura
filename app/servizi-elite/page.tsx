@@ -88,7 +88,7 @@ export default function ServiziElitePage() {
     <div className="min-h-screen bg-[var(--color-sand)] pt-32 overflow-x-hidden">
       
       {/* Intestazione della Pagina Elite */}
-      <header className="container mx-auto px-4 md:px-8 py-20 md:py-32 text-center max-w-5xl">
+      <header data-reveal className="container mx-auto px-4 md:px-8 py-20 md:py-32 text-center max-w-5xl">
         <span className="block font-sans text-sm md:text-base text-[var(--color-wine)] mb-6 font-semibold tracking-[0.3em] uppercase">
           Collezione Esclusiva
         </span>
@@ -117,7 +117,7 @@ export default function ServiziElitePage() {
                   Spaziatura Breathtaking: gap-16 su tablet, gap-32 su desktop 
                   Inversione dell'ordine flessibile con flex-row-reverse 
                 */}
-                <article className={`flex flex-col gap-16 lg:gap-32 items-center ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'}`}>
+                <article data-reveal className={`flex flex-col gap-16 lg:gap-32 items-center ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'}`}>
                   
                   {/* Blocco Testuale Elegante */}
                   <div className="flex-1 flex flex-col justify-center max-w-2xl lg:max-w-xl w-full">

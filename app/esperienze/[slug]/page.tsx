@@ -178,7 +178,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
             </Link>
           </nav>
 
-          <header className="max-w-5xl mx-auto text-center flex flex-col items-center gap-4 md:gap-6 mb-12 md:mb-16">
+          <header data-reveal className="max-w-5xl mx-auto text-center flex flex-col items-center gap-4 md:gap-6 mb-12 md:mb-16">
             <div className="flex flex-wrap items-center justify-center gap-3">
               <span className="font-sans text-xs md:text-sm uppercase tracking-[0.2em] font-medium text-[var(--color-wine)]">
                 {experience.subtitle}
@@ -217,7 +217,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
 
       {/* ── Sezione 2: Descrizione narrativa ── */}
       <section aria-label="Descrizione dell'esperienza" className="px-4 md:px-8 py-16 md:py-24">
-        <article className="max-w-4xl mx-auto text-center">
+        <article data-reveal className="max-w-4xl mx-auto text-center">
           <div className="w-16 h-px bg-[var(--color-wine)] opacity-50 mx-auto mb-8" aria-hidden="true" />
           <p className="font-display text-2xl sm:text-3xl md:text-4xl text-[var(--color-wine)] leading-snug mb-8">
             {experience.overview.lead}
@@ -235,7 +235,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
         <section aria-labelledby="pricing-title" className={`${altBg(0)} py-16 md:py-24 px-4 md:px-8`}>
           <div className="max-w-5xl mx-auto">
             <SectionHeader id="pricing-title" eyebrow="Trasparenza & Tariffe Ufficiali" title={experience.pricing.title} />
-            <article className="bg-white rounded-[var(--radius-card)] border border-[var(--color-wine)]/25 shadow-xl p-8 md:p-12 transition-all duration-300 hover:shadow-2xl">
+            <article data-reveal className="bg-white rounded-[var(--radius-card)] border border-[var(--color-wine)]/25 shadow-xl p-8 md:p-12 transition-all duration-300 hover:shadow-2xl">
               <PricingCard pricing={experience.pricing} />
             </article>
           </div>

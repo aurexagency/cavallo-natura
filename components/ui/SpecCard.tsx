@@ -39,7 +39,7 @@ interface SpecCardProps {
 export function SpecCard({ icon, title, headingLevel = "h3", children }: SpecCardProps) {
   const Heading = headingLevel;
   return (
-    <article className="bg-[var(--color-sand)] p-8 md:p-12 rounded-[var(--radius-card)] shadow-sm hover:shadow-xl transition-shadow duration-300 flex flex-col gap-6 border border-[var(--color-saddle)]/10">
+    <article data-reveal className="bg-[var(--color-sand)] p-8 md:p-12 rounded-[var(--radius-card)] shadow-sm hover:shadow-xl transition-shadow duration-300 flex flex-col gap-6 border border-[var(--color-saddle)]/10">
       <div className="flex items-center gap-4">
         <span className="flex items-center justify-center w-14 h-14 shrink-0 rounded-full bg-[var(--color-cn-cream)] text-[var(--color-wine)] border border-[var(--color-wine)]/15">
           {icon}

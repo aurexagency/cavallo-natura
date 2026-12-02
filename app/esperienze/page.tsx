@@ -53,7 +53,7 @@ export default function EsperienzePage() {
       <section className="container mx-auto px-4 md:px-8">
         
         {/* Intestazione della pagina */}
-        <header className="max-w-4xl mx-auto text-center mb-20 md:mb-24 flex flex-col gap-4">
+        <header data-reveal className="max-w-4xl mx-auto text-center mb-20 md:mb-24 flex flex-col gap-4">
           <span className="block font-sans text-lg md:text-xl text-[var(--color-wine)] font-medium tracking-widest uppercase">
             Vivi la Maremma in sella
           </span>
